@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test and local runtime artifacts
+coverage/
+dist/
+.vite/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
